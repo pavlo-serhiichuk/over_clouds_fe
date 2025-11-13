@@ -1,0 +1,53 @@
+.Dropdown {
+  border: 2px solid #3b82f6;
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  padding: 5px;
+  gap: 5px;
+  border-radius: 8px;
+
+  &:hover {
+    //transform: translateY(-1px);
+    .button {
+      background: #2563eb;
+    }
+  }
+}
+
+.button {
+  background: #3b82f6;
+  color: #fff;
+  border: none;
+  border-radius: 8px;
+  padding: 0.1rem 1rem;
+  font-weight: 500;
+  cursor: pointer;
+  transition: background 0.2s ease, transform 0.15s ease;
+  display: flex;
+  align-items: center;
+  gap: 0.4rem;
+  width: 100px;
+}
+
+.options {
+  border: 1px solid #3b82f6;
+  width: 165px;
+  margin-top: 7px;
+  background-color: #fff;
+  border-radius:  0 0 13px 13px;
+  .option {
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    padding: 10px;
+    &:hover {
+      background: #3b82f6;
+      color: #fff;
+    }
+  }
+  .selected {
+    background: rgba(59, 130, 246, 0.86);
+    color: #fff;
+  }
+}

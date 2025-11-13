@@ -1,0 +1,102 @@
+.Header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background: #ffffff;
+  border-bottom: 1px solid #e5e7eb;
+  padding: 0.75rem 2rem;
+  box-shadow: 0 1px 4px rgba(0, 0, 0, 0.05);
+  height: 64px;
+  position: sticky;
+  top: 0;
+  z-index: 10;
+}
+
+/* Clickable title */
+.title {
+  font-size: 1.6rem;
+  font-weight: 700;
+  color: #2875f4;
+  letter-spacing: 0.3px;
+  text-decoration: none;
+  cursor: pointer;
+  transition: color 0.2s ease, transform 0.15s ease;
+
+  &:hover {
+    color: #2563eb;
+    transform: translateY(-1px);
+  }
+
+  &:active {
+    transform: translateY(0);
+  }
+
+  &:focus-visible {
+    outline: 2px solid #2563eb;
+    outline-offset: 3px;
+    border-radius: 4px;
+  }
+}
+
+.profileWrapper {
+  display: flex;
+  gap: 20px;
+}
+
+.profile {
+  display: flex;
+  align-items: center;
+  gap: 0.75rem;
+  color: #374151;
+  font-size: 1rem;
+  font-weight: 500;
+  cursor: pointer;
+  transition: color 0.2s ease, transform 0.2s ease;
+
+  &:hover {
+    color: #111827;
+    transform: translateY(-1px);
+  }
+
+  .avatar, .placeholder {
+    width: 36px;
+    height: 36px;
+    border-radius: 50%;
+    object-fit: cover;
+    border: 2px solid #e5e7eb;
+    background-color: #f3f4f6;
+  }
+
+  span {
+    white-space: nowrap;
+  }
+}
+
+/* Dark mode */
+@media (prefers-color-scheme: dark) {
+  .Header {
+    background: #1f2937;
+    border-bottom: 1px solid #374151;
+  }
+
+  .title {
+    color: #60a5fa;
+
+    &:hover {
+      color: #93c5fd;
+    }
+  }
+
+  .profile {
+    color: #e5e7eb;
+
+    &:hover {
+      color: #fff;
+    }
+
+    img {
+      border-color: #4b5563;
+      background-color: #374151;
+    }
+  }
+}

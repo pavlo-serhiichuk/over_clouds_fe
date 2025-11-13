@@ -1,0 +1,20 @@
+@use "reset";
+@use 'themes/light';
+@use 'themes/dark';
+@use 'themes/green';
+@use 'variables/globals';
+@use 'fonts/fonts';
+
+.app {
+  height: 100vh;
+  overflow: scroll;
+  font: var(--font-16);
+  color: var(--content-text-color);
+  background-color: var(--content-bg);
+}
+
+.app-content {
+  display: flex;
+  height: calc(100vh - var(--navbar-height) - 6px);
+}
+

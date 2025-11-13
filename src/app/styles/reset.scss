@@ -1,0 +1,14 @@
+@use 'fonts/fonts';
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+input, button, textarea, select {
+    font: inherit;
+    background-color: transparent;
+    border-radius: 6px;
+    padding: 0 6px;
+}

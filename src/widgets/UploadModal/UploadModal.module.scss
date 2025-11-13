@@ -1,0 +1,41 @@
+.list {
+  height: 240px;
+  overflow: scroll;
+  padding: 12px;
+  display: flex;
+  gap: 10px;
+  flex-direction: column;
+}
+
+.fileWrapper {
+  border: 1px solid #f5f4f4;
+  border-radius: 10px;
+  padding: 10px;
+}
+
+.fileName {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.loadingBar {
+  width: 100%;
+  height: 30px;
+  background-color: #f5f4f4;
+  position: relative;
+  border-radius: 10px;
+}
+
+.progress {
+  background-color: #18b9ca;
+  height: 30px;
+  border-radius: 10px;
+}
+
+.progressResult {
+  position: absolute;
+  left: 46%;
+  top: 5px;
+  color: white;
+}

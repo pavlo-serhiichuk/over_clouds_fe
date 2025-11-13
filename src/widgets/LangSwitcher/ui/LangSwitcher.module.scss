@@ -1,0 +1,19 @@
+.LangSwitcher {
+  button:first-child {
+    border-radius: 7px 0 0 7px;
+  }
+
+  button:last-child {
+    border-radius: 0 7px 7px 0;
+  }
+  button {
+    color: #fff;
+    cursor: pointer;
+    border: 1px solid #fff;
+  }
+}
+
+.selected {
+  background-color: #fff;
+  color: #000 !important;
+}

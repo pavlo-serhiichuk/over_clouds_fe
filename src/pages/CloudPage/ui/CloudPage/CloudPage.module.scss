@@ -1,0 +1,21 @@
+.CloudPage, .dnd {
+  padding: 2rem;
+  background: #f9fafb;
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  gap: 2rem;
+  font-family: Inter, sans-serif;
+}
+
+.dnd {
+  padding: 20px;
+  .dragArea {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    border: 3px dotted red;
+    width: 100%;
+    height: calc(100vh - 110px);
+  }
+}
